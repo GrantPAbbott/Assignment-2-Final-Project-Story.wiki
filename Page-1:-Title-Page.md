@@ -1,1 +1,7 @@
-Welcome to the Assignment-2-Final-Project-Story wiki!
+**Title of game:** The Ghost's Labyrinth
+
+**Intended game systems:** PC, Mac, Nintendo Switch, Xbox Series X, PS5
+
+**Target age of players:** 10-18
+
+**Intended ESRB rating:** E 10+
