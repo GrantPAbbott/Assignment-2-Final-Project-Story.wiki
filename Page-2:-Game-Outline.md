@@ -1,1 +1,3 @@
-[sample text]
+**Game story summary:** 
+
+**Game flow:** 
