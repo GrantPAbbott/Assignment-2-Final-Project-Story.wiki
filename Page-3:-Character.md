@@ -8,4 +8,4 @@
 
 **Pronouns:** They/them
 
-**Background info:** 
+**Background info:** Brooke lived in a village with her parents who 
