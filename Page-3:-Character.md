@@ -2,10 +2,10 @@
 
 **Name:** Brooke
 
-**Age:** 16
+**Age:** 13
 
 **Sex:** Female
 
 **Pronouns:** They/them
 
-**Background info:** Brooke lived in a village with her parents who 
+**Background info:** Brooke lived in a village with her parents and older sister, all of which were pretty neglectful of Brooke and didn't choose to spend much quality time with them at all. 
