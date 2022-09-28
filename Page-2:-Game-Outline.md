@@ -1,3 +1,3 @@
-**Game story summary:** 
+**Game story summary:** A human named Brooke becomes a ghost after accidentally falling off of a cliff and landing on the floor deep underground. In Brooke's universe, ghosts start off pretty weak and have to find the right essences in order to gain more power. Brooke's goal is to gather enough power so they can escape the underground and find inner peace so they can move on the afterlife.
 
 **Game flow:** 
