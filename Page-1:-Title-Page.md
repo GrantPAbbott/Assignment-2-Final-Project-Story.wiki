@@ -5,3 +5,5 @@
 **Target age of players:** 10-18
 
 **Intended ESRB rating:** E 10+
+
+**Projected ship date:** December 15, 2022
