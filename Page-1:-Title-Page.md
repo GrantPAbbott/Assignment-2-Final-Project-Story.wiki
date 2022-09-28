@@ -2,7 +2,7 @@
 
 **Intended game systems:** PC, Mac, Nintendo Switch, Xbox Series X, PS5
 
-**Target age of players:** 10-18
+**Target age of players:** 10 and up
 
 **Intended ESRB rating:** E 10+
 
