@@ -15,3 +15,7 @@ Here are some examples of each of a few key features in the gameplay.
 * The Black and White Zone's hazards include damaging grey spikes, black vortexes that can draw you towards it and will send you to the beginning of the room when sucked in, and white vortexes which push you away rather than suck you in, which can cause you to be pushed into spikes or enemies.
 
 **Power-ups:** 
+* Like I mentioned before
+
+**Collectibles:**
+*  
