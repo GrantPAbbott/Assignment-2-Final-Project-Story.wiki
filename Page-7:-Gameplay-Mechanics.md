@@ -4,7 +4,7 @@ Here are some examples of each of a few key features in the gameplay.
 
 * Since you can't jump at the beginning there are some moving platforms to help you move around easier.
 * The magivators, as I mentioned earlier, let you travel from one zone to another.
-* In some rooms there are checkpoints represented by a flag symbol that will light up when you pass them. Checkpoints will also restore your health when you pass a previously unlit one. The next time you run out of energy and lose, you will start out at your last checkpoint. When you quit the game manually, you will also start out at your last checkpoint.
+* In some rooms there are checkpoints represented by a flag symbol that will light up when you pass them. Checkpoints will also restore your health when you pass a previously unlit one. The next time you run out of health and lose, you will start out at your last checkpoint. When you quit the game manually, you will also start out at your last checkpoint.
 
 **Hazards:** 
 
@@ -17,7 +17,7 @@ Here are some examples of each of a few key features in the gameplay.
 **Power-ups:**
 * When enemies are defeated, they sometimes drop hearts which restore some of your health, or triangles which restore some of your power bar.
 * Like I mentioned on Page 4, the first essence you will receive will let you stay on the same X-axis position for a few seconds, allowing you to float in the air temporarily
-* The second essence will allow you to shoot 
+* The second essence will allow you to shoot energy balls that can damage enemies and break certain kinds of blocks. 
 * The third and final essence in the Crystal Zone will allow you to boost yourself upwards, similar to a jump.
 
 **Collectibles:**
