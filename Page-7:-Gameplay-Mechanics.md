@@ -21,4 +21,4 @@ Here are some examples of each of a few key features in the gameplay.
 * The third and final essence in the Crystal Zone will allow you to boost yourself upwards, similar to a jump.
 
 **Collectibles:**
-*  
+* The only collectables in the game are the 3 keys that you will need to access the Black and White Zone. Each key is located in the Cryo, Pyro, and Electro zones; one key for each zone.
