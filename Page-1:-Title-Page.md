@@ -1,4 +1,4 @@
-**Title of game:** The Ghost's Labyrinth
+**Title of game:** _The Ghost's Labyrinth_
 
 **Intended game systems:** PC, Mac, Nintendo Switch, Xbox Series X, PS5
 
