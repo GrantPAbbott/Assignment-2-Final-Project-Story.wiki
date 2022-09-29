@@ -1,1 +1,1 @@
-Like I mentioned earlier, _The Ghost's Labyrinth_
+Like I mentioned earlier, _The Ghost's Labyrinth_ is a Metroidvania game, where you have to get certain upgrades to progress throughout the game. Since I established that ghosts in this universe need the right essences to become stronger, those essences will be the upgrades that Brooke will need to obtain to escape the cavern.
