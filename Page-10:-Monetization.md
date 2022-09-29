@@ -1,1 +1,1 @@
-[sample text]
+_The Ghost's Labyrinth_ is intended to cost $5 with no in-game costs or paid DLC.
