@@ -1,1 +1,1 @@
-[sample text]
+Like I mentioned earlier, _The Ghost's Labyrinth_
