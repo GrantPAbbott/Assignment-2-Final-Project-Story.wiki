@@ -1,4 +1,4 @@
-Like I mentioned on page ?, _The Ghost's Labyrinth_ is a Metroidvania game, where you have to get certain upgrades to progress throughout the game. Since I established that ghosts in this universe need the right essences to become stronger, those essences will be the upgrades that Brooke will need to obtain to escape the cavern. 
+Like I mentioned on page 2, _The Ghost's Labyrinth_ is a Metroidvania game, where you have to get certain upgrades to progress throughout the game. Since I established that ghosts in this universe need the right essences to become stronger, those essences will be the upgrades that Brooke will need to obtain to escape the cavern. 
 
 As Brooke, the player will start out with the controls to move left and right, can open up a map to see where they are and where they've been, can toggle from the map to a status menu to see what they've acquired, and can open the pause menu where they can change the settings or return to the main menu. They unfortunately cannot jump or do anything else in-game besides moving left and right at default. 
 
